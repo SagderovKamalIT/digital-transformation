@@ -24,8 +24,6 @@ const ProgramSection = () => {
                 <ProgramButton >РЕГИСТРАЦИЯ
 
                 </ProgramButton>
-
-                <span className={styles.program__span}></span>
               </ProgramSmallCard>
 
               <ProgramBigCard>
@@ -53,7 +51,6 @@ const ProgramSection = () => {
                 <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>11:15-11:30</h3>
 
                 <ProgramButton>ПЕРЕРЫВ</ProgramButton>
-                <span className={styles.program__span}></span>
               </ProgramSmallCard>
 
               <ProgramBigCard>
@@ -81,7 +78,6 @@ const ProgramSection = () => {
                 <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>13:00-13:30</h3>
 
                 <ProgramButton>КОФЕ-БРЕЙК</ProgramButton>
-                <span className={styles.program__span}></span>
               </ProgramSmallCard>
 
               <ProgramBigCard>
@@ -91,10 +87,9 @@ const ProgramSection = () => {
                   <ProgramButton>МОЛОДЕЖНАЯ СЕКЦИЯ</ProgramButton>
                   <p>Цифровые технологии в управлении</p>
                 </div>
-                <ProgramButton className={styles.program__location}>
+                <p className={styles.program__location}>
                   Зал №1, главный корпус РУДН
-                </ProgramButton>
-                <span className={styles.program__span}></span>
+                </p>
               </ProgramBigCard>
             </div>
           </div>

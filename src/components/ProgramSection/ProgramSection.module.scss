@@ -118,8 +118,10 @@ line-height: 96%;
 }
 
 .program__location {
-  max-width: 404px;
-  width: 100%;
+  font-family: "Inter-c", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 120%;
 }
 
 .program__breakCard {
@@ -232,7 +234,7 @@ line-height: 96%;
   }
 
   .program__location {
-    max-width: 404px;
+    font-size: 16px;
   }
 
   .program__sectionSmall {
@@ -300,7 +302,7 @@ line-height: 96%;
   }
 
   .program__location {
-    max-width: 250px;
+    font-size: 15px;
   }
 
   .program__sectionSmall {
@@ -364,7 +366,7 @@ line-height: 96%;
   }
 
   .program__location {
-    max-width: 250px;
+    font-size: 14px;
   }
 
   .program__sectionSmall {
@@ -429,7 +431,7 @@ line-height: 96%;
   }
 
   .program__location {
-    max-width: 230px;
+    font-size: 14px;
   }
 
   p {
@@ -486,7 +488,7 @@ line-height: 96%;
   }
 
   .program__location {
-    max-width: 191px;
+    font-size: 12px;
   }
 
 

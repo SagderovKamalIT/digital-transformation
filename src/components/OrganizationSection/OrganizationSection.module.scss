@@ -19,7 +19,7 @@
 
 .organization__list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
 
   gap: clamp(20px, 5vw, 50px);
  align-items: center;
@@ -31,7 +31,7 @@
 
      font-family: "Inter-c", sans-serif;
     font-weight: 600;
-    font-size: 24px;
+    font-size: 22px;
     line-height: 110%;
   }
 
