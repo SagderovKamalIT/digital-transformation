@@ -100,6 +100,12 @@
   gap: 47px;
 }
 
+.program__sectionPart2 {
+  display: flex;
+  flex-direction: column;
+  gap: 47px;
+}
+
 .program__sectionContainer {
   display: flex;
   flex-direction: row;
@@ -222,6 +228,10 @@ line-height: 96%;
     gap: 36px;
   }
 
+  .program__sectionPart2 {
+    gap: 36px;
+  }
+
   .program__sectionContainer {
     gap: 20px;
     align-items: center;
@@ -286,6 +296,10 @@ line-height: 96%;
   }
 
   .program__section {
+    gap: 25px;
+  }
+
+  .program__sectionPart2 {
     gap: 25px;
   }
 
@@ -355,6 +369,10 @@ line-height: 96%;
     gap: 18px;
   }
 
+  .program__sectionPart2 {
+    gap: 18px;
+  }
+
   .program__sectionContainer {
     gap: 10px;
 
@@ -412,6 +430,10 @@ line-height: 96%;
     gap: 12px;
   }
 
+  .program__sectionPart2 {
+    gap: 12px;
+  }
+
   
 
 
@@ -427,7 +449,7 @@ line-height: 96%;
   }
 
   .program__sectionSmall {
-    gap: 10px;
+    gap: 35px;
   }
 
   .program__location {
