@@ -1,19 +1,18 @@
 import styles from "./DirectionSectionSmallCard.module.scss";
 
-const DirectionSectionSmallCard = ({ text, underline }) => {
-  const newLocal = "";
+const DirectionSectionSmallCard = ({ text, underline, href }) => {
   return (
     <div className={styles.card}>
       <h4 className={styles.card__title}>{text}</h4>
 
       <div className={styles.card__Underline}>
-        <a  href="/Образец оформления статьи.docx"
+        <a  href={href}
           target="_blank"
           rel="noopener noreferrer" className={styles.card__UnderlineText}>{underline}</a>
 
         <a
           className={styles.card__Button}
-          href="/Образец оформления статьи.docx"
+          href={href}
           target="_blank"
           rel="noopener noreferrer"
         >

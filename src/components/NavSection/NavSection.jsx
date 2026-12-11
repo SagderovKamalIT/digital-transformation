@@ -36,7 +36,7 @@ const NavSection = () => {
 
             <a
               className={styles.nav__linksRegistration}
-              href="https://forms.yandex.ru/u/690074fd49363922ca9376fd  "
+              href="https://forms.yandex.ru/u/6b19a52128697b6b939e5bcd/"
               target="_blank"
               rel="noopener noreferrer"
             >
