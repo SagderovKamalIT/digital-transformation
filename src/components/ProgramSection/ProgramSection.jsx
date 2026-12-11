@@ -6,7 +6,6 @@ import ProgramSpeakers from "./ProgramSpeakers/ProgramSpeakers";
 import {
   speakersData,
   speakersDataPart2,
-  speakersDataYouth,
 } from "./ProgramSpeakers/speakersData";
 import Title from "../Title/Title";
 
@@ -37,10 +36,6 @@ const ProgramSection = () => {
 
                   <p>Цифровые технологии для бизнеса</p>
                 </div>
-                <p className={styles.program__location}>
-                  Место проведения: конференц-зал экономического факультета РУДН
-                </p>
-
                 <span className={styles.program__span}></span>
 
                 <div className={styles.program__container}>
@@ -54,7 +49,7 @@ const ProgramSection = () => {
             </div>
 
             <div className={styles.program__sectionPart2}>
-              <ProgramSmallCard className="myCustomClass">
+              <ProgramSmallCard className={styles.program__breakCard}>
                 <h3 className={`${styles.program__sectionTitle} ${styles.program__container}`}>11:15-11:30</h3>
 
                 <ProgramButton>ПЕРЕРЫВ</ProgramButton>
@@ -69,10 +64,6 @@ const ProgramSection = () => {
 
                   <p>Цифровые технологии в сфере туризма и индустрии гостеприимства</p>
                 </div>
-                <p className={styles.program__location}>
-                  Место проведения: конференц-зал экономического факультета РУДН
-                </p>
-
                 <span className={styles.program__span}></span>
 
                 <div className={styles.program__container}>
@@ -100,18 +91,10 @@ const ProgramSection = () => {
                   <ProgramButton>МОЛОДЕЖНАЯ СЕКЦИЯ</ProgramButton>
                   <p>Цифровые технологии в управлении</p>
                 </div>
-                <p className={styles.program__location}>
-                  Место проведения: зал №1 главного корпуса РУДН
-                </p>
+                <ProgramButton className={styles.program__location}>
+                  Зал №1, главный корпус РУДН
+                </ProgramButton>
                 <span className={styles.program__span}></span>
-
-                <div className={styles.program__container}>
-                  <h3 className={`${styles.program__sectionTitle} ${styles.program__sectionMobile}`}>МОДЕРАТОР</h3>
-
-                  <div>
-                    <ProgramSpeakers data={speakersDataYouth} />
-                  </div>
-                </div>
               </ProgramBigCard>
             </div>
           </div>

@@ -89,12 +89,6 @@
       width: 100%;
     }
 
-    &Element:nth-child(3) {
-      grid-column: 1 / -1;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -122,12 +116,6 @@
       text-align: center;
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -152,12 +140,6 @@
       text-align: center;
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -190,12 +172,6 @@
 
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: start;
-      align-items: start;
-      text-align: start;
-    }
   }
 
   .organization__listElement {

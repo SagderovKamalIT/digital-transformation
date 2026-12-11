@@ -3,7 +3,6 @@ import ostrovskaya from "../../../assets/images/ProgramSpeakers/Островск
 import volkov from "../../../assets/images/ProgramSpeakers/Волков_Владимир.png";
 import kislov from "../../../assets/images/ProgramSpeakers/Кислов_Алексей.png";
 import gerneshiy from "../../../assets/images/ProgramSpeakers/Гернешний_Василий.png";
-import goryanov from "../../../assets/images/ProgramSpeakers/Горянов_Константин.png";
 import gerneshiyV from "../../../assets/images/ProgramSpeakers/Гернеший_ВасилийВ.png";
 import krasnorutskaya from "../../../assets/images/ProgramSpeakers/krasnorutskaya.png";
 import volkovv from "../../../assets/images/ProgramSpeakers/Волков.png";
@@ -15,7 +14,6 @@ import borisov from "../../../assets/images/ProgramSpeakers/Борисов.png";
 import konstatinov from "../../../assets/images/ProgramSpeakers/konstatinov.png";
 import nazyuta from "../../../assets/images/ProgramSpeakers/Назюта_Сергей.jpg";
 import konstantinidi from "../../../assets/images/ProgramSpeakers/Константиниди_Христофор.jpg";
-import placeholder from "../../../assets/images/ProgramSpeakers/photo.png";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -94,15 +92,6 @@ export const speakersDataPart2 = [
     ],
   },
   {
-    name: "Горяинов Константин Станиславович",
-    src: goryanov,
-    alt: "Горяинов Константин Станиславович",
-    text: [
-      "Исполнительный директор \nООО «Сафмар плаза»",
-      "Генеральный менеджер отеля «Националь»",
-    ],
-  },
-  {
     name: "Гернеший Василий Васильевич",
     src: gerneshiy,
     alt: "Гернеший Василий Васильевич",
@@ -137,17 +126,5 @@ export const speakersDataPart2 = [
     src: konstatinov,
     alt: "Константинов Никита Сергеевич",
     text: ["Разработчик VISIT RUSSIA"],
-  },
-];
-
-export const speakersDataYouth = [
-  {
-    name: "Абуева Милана Магомед-Салиевна",
-    src: placeholder,
-    alt: "Абуева Милана Магомед-Салиевна",
-    text: [
-      "Модератор молодежной секции",
-      "Заместитель директора ВШУ, к.э.н.",
-    ],
   },
 ];
