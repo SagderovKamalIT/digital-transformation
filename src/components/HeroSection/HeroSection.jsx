@@ -14,7 +14,7 @@ const HeroSection = () => {
           <div className={styles.section__wrap}>
             <div className={styles.hero__container}>
               <div className={styles.hero__info}>
-                <HeroInfo>9 декабря 2025</HeroInfo>
+                <HeroInfo>18 декабря 2026</HeroInfo>
 
                 <HeroInfoBig>
                   Конференц-зал экономического факультета РУДН
@@ -40,7 +40,7 @@ const HeroSection = () => {
 
                   <a
                     className={styles.hero__mainButton}
-                    href="https://forms.yandex.ru/u/690074fd49363922ca9376fd"
+                    href="https://forms.yandex.ru/u/6b19a52128697b6b939e5bcd/"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

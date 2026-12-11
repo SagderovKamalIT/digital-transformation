@@ -1,6 +1,7 @@
 @use "../../styles/core" as *;
 @use "../../styles/variables" as *;
 @use "../../styles/mixins" as *;
+@use "sass:color";
 
 .hero {
   position: relative;
@@ -208,7 +209,7 @@
   transition: color 0.4s ease;
 
   &:hover {
-    color: lighten($blue-zodiac, 30%);
+    color: color.adjust($blue-zodiac, $lightness: 30%);
   }
 
   @include btn(

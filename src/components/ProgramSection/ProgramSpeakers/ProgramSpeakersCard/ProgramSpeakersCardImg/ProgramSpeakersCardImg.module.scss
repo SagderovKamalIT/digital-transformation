@@ -2,6 +2,10 @@
   border-radius: 126px;
 width: 179px;
 height: 178px;
+object-fit: cover;
+object-position: center 25%;
+aspect-ratio: 1 / 1;
+display: block;
 }
 
 @media (max-width: 1620px) {

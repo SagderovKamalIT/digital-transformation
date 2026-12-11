@@ -33,6 +33,15 @@ const OrganizationSection = () => {
                   </span>
                   <p className={styles.organization__listParagraph} >Кокуйцева Татьяна Владимировна</p>
                 </li>
+                <li className={styles.organization__listElement}>
+                  <strong>Заместитель</strong>
+                  <span className={styles.organization__listSpan}>
+                    директора ВШУ, к.э.н.
+                  </span>
+                  <p className={styles.organization__listParagraph}>
+                    Абуева Милана Магомед-Салиевна
+                  </p>
+                </li>
               </ul>
             </div>
           </OrgCard>

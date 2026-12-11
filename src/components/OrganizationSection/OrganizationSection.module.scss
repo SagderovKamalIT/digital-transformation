@@ -19,7 +19,7 @@
 
 .organization__list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
 
   gap: clamp(20px, 5vw, 50px);
  align-items: center;
@@ -31,7 +31,7 @@
 
      font-family: "Inter-c", sans-serif;
     font-weight: 600;
-    font-size: 24px;
+    font-size: 22px;
     line-height: 110%;
   }
 
@@ -89,12 +89,6 @@
       width: 100%;
     }
 
-    &Element:nth-child(3) {
-      grid-column: 1 / -1;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -122,12 +116,6 @@
       text-align: center;
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -152,12 +140,6 @@
       text-align: center;
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: center;
-      align-items: center;
-      text-align: center;
-    }
   }
 }
 
@@ -190,12 +172,6 @@
 
     }
 
-    &Element:nth-child(3) {
-      grid-column: auto;
-      justify-self: start;
-      align-items: start;
-      text-align: start;
-    }
   }
 
   .organization__listElement {

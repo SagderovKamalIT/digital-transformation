@@ -2,7 +2,7 @@ import React, { useState, useCallback } from "react";
 import styles from "./HeroButton.module.scss";
 
 
-const Button = ({ label = "Нажать", onToggle, className = "", size = "small", bg = "default" }) => {
+const Button = ({ label = "Нажать", onToggle, className = "", size = "small" }) => {
   const [active, setActive] = useState(false);
 
   const handleToggle = useCallback(() => {

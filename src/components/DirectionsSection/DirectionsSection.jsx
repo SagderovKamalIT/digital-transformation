@@ -90,10 +90,11 @@ const DirectionsSection = () => {
             <div className={styles.direction__cardSmall}>
               <DirectionSectionSmallCard
                 text="ТРЕБОВАНИЯ К ПУБЛИКАЦИЯМ"
-                underline="Срок подачи 14 ноября"
+                underline="Срок подачи 08 февраля 2027 года"
+                href="https://disk.yandex.ru/i/Ypwq4nscC2HmfA"
               />
 
-              <p>Сборник материалов конференции будет размещен в РИНЦ</p>
+              <p>Сборник материалов конференции будет размещен в РИНЦ</p>
             </div>
           </div>
         </div>

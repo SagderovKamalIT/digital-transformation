@@ -1,6 +1,7 @@
 @use "../../../styles/core" as *;
 @use "../../../styles/fonts" as *;
 @use "../../../styles/variables" as *;
+@use "sass:color";
 
 .card {
   display: flex;
@@ -32,7 +33,7 @@
     text-decoration: underline;
     color: $blue-zodiac;
      &:hover {
-    color: lighten($blue-zodiac, 10%);
+    color: color.adjust($blue-zodiac, $lightness: 10%);
   }
   transition: color 0.2s ease;
   }
@@ -47,7 +48,7 @@
 .card__UnderlineButton {
   color: $blue-zodiac;
   &:hover {
-    color: lighten($blue-zodiac, 10%);
+    color: color.adjust($blue-zodiac, $lightness: 10%);
   }
   transition: color 0.2s ease;
 }

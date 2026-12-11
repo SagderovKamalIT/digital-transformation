@@ -32,7 +32,7 @@ const HeroSectionMobile = () => {
             </div>
 
             <div className={styles.hero__sectionSecond}>
-              <h3>11:00-18:00</h3>
+              <h3>09:00-14:50</h3>
 
               <div className={styles.hero__sectionContainer}>
                 <img src={heroTag} alt="Навигационная иконка" />
@@ -40,7 +40,7 @@ const HeroSectionMobile = () => {
                   <h2
                     className={`${styles.hero__mainTitle} ${styles.hero__sectionTitle}`}
                   >
-                    9 ДЕКАБРЯ 2025
+                    18 ДЕКАБРЯ 2026
                   </h2>
 
                   <p
@@ -62,7 +62,7 @@ const HeroSectionMobile = () => {
 
             <a
               className={styles.hero__mainButton}
-              href="https://forms.yandex.ru/u/690074fd49363922ca9376fd"
+              href="https://forms.yandex.ru/u/6b19a52128697b6b939e5bcd/"
               target="_blank"
               rel="noopener noreferrer"
             >
