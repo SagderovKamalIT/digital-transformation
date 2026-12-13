@@ -7,7 +7,7 @@ import gernehiyV from "../../../assets/images/ProgramSpeakers/Гернеший_�
 import volkovv from "../../../assets/images/ProgramSpeakers/Волков.png";
 import nazyuta from "../../../assets/images/ProgramSpeakers/Назюта_Сергей.jpg";
 import konstantinidi from "../../../assets/images/ProgramSpeakers/Константиниди_Христофор.jpg";
-import nikishin from "../../../assets/images/ProgramSpeakers/Никишин_ДмитрийЕвгеньевич.jpg";
+import koval from "../../../assets/images/ProgramSpeakers/Коваль_ИгорьСергеевич.jpg";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -34,7 +34,7 @@ export const speakersData = [
   },
   {
     name: "Коваль Игорь Сергеевич",
-    src: null,
+    src: koval,
     alt: "Коваль Игорь Сергеевич",
     text: ["Директор департамента образования и науки RWB (Russ&Wildberries)"],
   },
@@ -112,7 +112,7 @@ export const speakersDataPart2 = [
   },
   {
     name: "IT директор холдинга «Сафмар Плаза» Никишин Дмитрий Евгеньевич",
-    src: nikishin,
+    src: null,
     alt: "Никишин Дмитрий Евгеньевич",
     text: [],
   },
