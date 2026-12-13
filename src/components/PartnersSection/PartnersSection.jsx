@@ -1,21 +1,21 @@
 import Title from "../Title/Title";
 import styles from "./PartnersSection.module.scss";
 
-import C1 from "../../assets/images/PartnersSection/C1.png";
-import Linux from "../../assets/images/PartnersSection/astra_linuxpng.png";
 import Pognali from "../../assets/images/PartnersSection/pognali.png";
 import SM from "../../assets/images/PartnersSection/sm.png";
 import travelline from "../../assets/images/PartnersSection/travelline.png";
+import WB from "../../assets/images/PartnersSection/wb.png";
+import Softline from "../../assets/images/PartnersSection/softline.png";
+import Cosmos from "../../assets/images/PartnersSection/cosmos.jpg";
 
 const PartnersSection = () => {
   const partners1 = [
-    { src: C1, alt: "C1", className: styles.partner__img },
-
      { src: travelline, alt: "Travelline", className: styles.specialLogo2 },
-
-      { src: Linux, alt: "Linux", className: styles.partner__img },
     { src: Pognali, alt: "Pognali", className: styles.partner__img },
     { src: SM, alt: "SM", className: styles.specialLogo3 },
+    { src: WB, alt: "Wildberries", className: styles.partner__img },
+    { src: Softline, alt: "Softline", className: styles.specialLogo2 },
+    { src: Cosmos, alt: "Cosmos", className: styles.specialLogo2 },
   ];
 
   
