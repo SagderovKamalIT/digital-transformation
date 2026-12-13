@@ -5,8 +5,8 @@ import Pognali from "../../assets/images/PartnersSection/pognali.png";
 import SM from "../../assets/images/PartnersSection/sm.png";
 import travelline from "../../assets/images/PartnersSection/travelline.png";
 import WB from "../../assets/images/PartnersSection/wb.png";
-import Softline from "../../assets/images/PartnersSection/softline-placeholder.svg";
-import Cosmos from "../../assets/images/PartnersSection/cosmos-placeholder.svg";
+import Softline from "../../assets/images/PartnersSection/softline.png";
+import Cosmos from "../../assets/images/PartnersSection/cosmos.jpg";
 
 const PartnersSection = () => {
   const partners1 = [
