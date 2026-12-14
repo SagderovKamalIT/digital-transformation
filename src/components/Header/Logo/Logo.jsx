@@ -1,5 +1,5 @@
 import styles from "./Logo.module.scss";
-import logoDesktop from "../../../assets/images/rund-logo.png";
+import logoDesktop from "../../../assets/images/rudn-logo.png";
 import logoTablet from "../../../assets/images/rudn-logo_tablet.png";
 
 const Logo = () => {
