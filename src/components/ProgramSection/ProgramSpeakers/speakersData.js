@@ -3,11 +3,12 @@ import ostrovskaya from "../../../assets/images/ProgramSpeakers/Островск
 import andreev from "../../../assets/images/ProgramSpeakers/Андреев.png";
 import gerber from "../../../assets/images/ProgramSpeakers/Гербер.png";
 import gernehiy from "../../../assets/images/ProgramSpeakers/Гернеший_Василий.png";
-import gernehiyV from "../../../assets/images/ProgramSpeakers/Гернеший_ВасилийВ.png";
-import volkovv from "../../../assets/images/ProgramSpeakers/Волков.png";
 import nazyuta from "../../../assets/images/ProgramSpeakers/Назюта_Сергей.jpg";
 import konstantinidi from "../../../assets/images/ProgramSpeakers/Константиниди_Христофор.jpg";
-import koval from "../../../assets/images/ProgramSpeakers/Коваль_ИгорьСергеевич.jpg";
+import koval from "../../../assets/images/ProgramSpeakers/koval.jpg";
+import nesterov from "../../../assets/images/ProgramSpeakers/nesterov.jpg";
+import nikishin from "../../../assets/images/ProgramSpeakers/nikishin.jpg";
+import lapikov from "../../../assets/images/ProgramSpeakers/lapikov.jpeg";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -51,10 +52,10 @@ export const speakersData = [
     text: [],
   },
   {
-    name: "Директор по развитию бизнеса ООО «Софтлайн Интеграция» Владимир Нестеров",
-    src: null,
+    name: "Нестеров Владимир",
+    src: nesterov,
     alt: "Владимир Нестеров",
-    text: [],
+    text: ["Директор по развитию бизнеса ООО «Софтлайн Интеграция»"],
   },
 ];
 
@@ -81,22 +82,16 @@ export const speakersDataPart2 = [
     ],
   },
   {
-    name: "Тимохов Федор Дмитриевич",
-    src: gernehiyV,
-    alt: "Тимохов Федор Дмитриевич",
-    text: ["Директор по продвижению TravelLine"],
+    name: "Лапиков Григорий Сергеевич",
+    src: lapikov,
+    alt: "Лапиков Григорий Сергеевич",
+    text: ["Руководитель клиентского сервиса компании «Pyrus»"],
   },
   {
     name: "Гербер Константин Александрович",
     src: gerber,
     alt: "Гербер Константин Александрович",
     text: ["HRS"],
-  },
-  {
-    name: "Волков Кирилл Алексеевич",
-    src: volkovv,
-    alt: "Волков Кирилл Алексеевич",
-    text: ["Директор TRN, \n основатель Travel IT World"],
   },
   {
     name: "Андреев Валентин Александрович",
@@ -111,9 +106,9 @@ export const speakersDataPart2 = [
     text: [],
   },
   {
-    name: "IT директор холдинга «Сафмар Плаза» Никишин Дмитрий Евгеньевич",
-    src: null,
+    name: "Никишин Дмитрий Евгеньевич",
+    src: nikishin,
     alt: "Никишин Дмитрий Евгеньевич",
-    text: [],
+    text: ["IT директор холдинга «Сафмар Плаза»"],
   },
 ];
