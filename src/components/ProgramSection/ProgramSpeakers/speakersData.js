@@ -10,6 +10,7 @@ import nesterov from "../../../assets/images/ProgramSpeakers/nesterov.jpg";
 import nikishin from "../../../assets/images/ProgramSpeakers/nikishin.jpg";
 import lapikov from "../../../assets/images/ProgramSpeakers/lapikov.jpeg";
 import kochetkova from "../../../assets/images/ProgramSpeakers/kochetkova1.jpg";
+import lihachev from "../../../assets/images/ProgramSpeakers/lihachev v2.jpg";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -47,10 +48,10 @@ export const speakersData = [
     text: [],
   },
   {
-    name: "Представитель Яндекс",
-    src: null,
-    alt: "Представитель Яндекс",
-    text: [],
+    name: "Лихачёв Сергей",
+    src: lihachev,
+    alt: "Лихачёв Сергей",
+    text: ["Руководитель по работе с учреждениями образования в сервисе «Яндекс 360»"],
   },
   {
     name: "Нестеров Владимир",
