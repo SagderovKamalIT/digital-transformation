@@ -9,6 +9,7 @@ import koval from "../../../assets/images/ProgramSpeakers/koval.jpg";
 import nesterov from "../../../assets/images/ProgramSpeakers/nesterov.jpg";
 import nikishin from "../../../assets/images/ProgramSpeakers/nikishin.jpg";
 import lapikov from "../../../assets/images/ProgramSpeakers/lapikov.jpeg";
+import kochetkova from "../../../assets/images/ProgramSpeakers/kochetkova1.jpg";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -100,9 +101,9 @@ export const speakersDataPart2 = [
     text: ["Генеральный директор «Погнали!»"],
   },
   {
-    name: "Представитель Cosmos",
+    name: "Представитель Туту.ру",
     src: null,
-    alt: "Представитель Cosmos",
+    alt: "Представитель Туту.ру",
     text: [],
   },
   {
@@ -110,5 +111,11 @@ export const speakersDataPart2 = [
     src: nikishin,
     alt: "Никишин Дмитрий Евгеньевич",
     text: ["IT директор холдинга «Сафмар Плаза»"],
+  },
+  {
+    name: "Кочеткова Дарья",
+    src: kochetkova,
+    alt: "Кочеткова Дарья",
+    text: ["Исполнительный директор «Островка»"],
   },
 ];
