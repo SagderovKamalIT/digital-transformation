@@ -101,9 +101,9 @@ export const speakersDataPart2 = [
     text: ["Генеральный директор «Погнали!»"],
   },
   {
-    name: "Представитель Cosmos",
+    name: "Представитель Туту.ру",
     src: null,
-    alt: "Представитель Cosmos",
+    alt: "Представитель Туту.ру",
     text: [],
   },
   {
