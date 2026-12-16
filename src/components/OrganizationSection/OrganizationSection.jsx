@@ -34,9 +34,9 @@ const OrganizationSection = () => {
                   <p className={styles.organization__listParagraph} >Кокуйцева Татьяна Владимировна</p>
                 </li>
                 <li className={styles.organization__listElement}>
-                  <strong>Заместитель</strong>
+                  <strong>Зам. председателя</strong>
                   <span className={styles.organization__listSpan}>
-                    директора ВШУ, к.э.н.
+                    заместитель директора ВШУ
                   </span>
                   <p className={styles.organization__listParagraph}>
                     Абуева Милана Магомед-Салиевна
