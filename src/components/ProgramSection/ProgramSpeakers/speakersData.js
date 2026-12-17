@@ -1,13 +1,17 @@
 import kvashin from "../../../assets/images/ProgramSpeakers/Квашин_Александ.png";
 import ostrovskaya from "../../../assets/images/ProgramSpeakers/Островская_Анна.png";
-import andreev from "../../../assets/images/ProgramSpeakers/Андреев.png";
+import pustov from "../../../assets/images/ProgramSpeakers/Пустов.png";
 import gerber from "../../../assets/images/ProgramSpeakers/Гербер.png";
 import gernehiy from "../../../assets/images/ProgramSpeakers/Гернеший_Василий.png";
-import gernehiyV from "../../../assets/images/ProgramSpeakers/Гернеший_ВасилийВ.png";
-import volkovv from "../../../assets/images/ProgramSpeakers/Волков.png";
 import nazyuta from "../../../assets/images/ProgramSpeakers/Назюта_Сергей.jpg";
 import konstantinidi from "../../../assets/images/ProgramSpeakers/Константиниди_Христофор.jpg";
-import koval from "../../../assets/images/ProgramSpeakers/Коваль_ИгорьСергеевич.jpg";
+import koval from "../../../assets/images/ProgramSpeakers/koval.jpg";
+import nesterov from "../../../assets/images/ProgramSpeakers/nesterov.jpg";
+import nikishin from "../../../assets/images/ProgramSpeakers/nikishin.jpg";
+import lapikov from "../../../assets/images/ProgramSpeakers/lapikov.jpeg";
+import kochetkova from "../../../assets/images/ProgramSpeakers/kochetkova1.jpg";
+import lihachev from "../../../assets/images/ProgramSpeakers/lihachev v2.jpg";
+import sokolenko from "../../../assets/images/ProgramSpeakers/Соколенко_Алексей_Олегович.png";
 
 // Порядок массивов определяет последовательность карточек в программе.
 export const speakersData = [
@@ -24,13 +28,13 @@ export const speakersData = [
     name: "Квашин Александр Дмитриевич",
     src: kvashin,
     alt: "Квашин Александр",
-    text: ["Директор по цифровизации РУДН"],
+    text: ["Директор по цифровизации РУДН, к.э.н."],
   },
   {
     name: "Островская Анна Александровна",
     src: ostrovskaya,
     alt: "Островская Анна",
-    text: ["Директор \nВысшей школы управления РУДН"],
+    text: ["Директор \nВысшей школы управления РУДН, к.э.н."],
   },
   {
     name: "Коваль Игорь Сергеевич",
@@ -39,22 +43,22 @@ export const speakersData = [
     text: ["Директор департамента образования и науки RWB (Russ&Wildberries)"],
   },
   {
-    name: "Представитель Сбер",
-    src: null,
-    alt: "Представитель Сбер",
-    text: [],
+    name: "Соколенко Алексей Олегович",
+    src: sokolenko,
+    alt: "Соколенко Алексей Олегович",
+    text: ["Директор управления ИИ-трансформации и технологического развития клиентов Сбер"],
   },
   {
-    name: "Представитель Яндекс",
-    src: null,
-    alt: "Представитель Яндекс",
-    text: [],
+    name: "Лихачёв Сергей Александрович",
+    src: lihachev,
+    alt: "Лихачёв Сергей Александрович",
+    text: ["Руководитель по работе с учреждениями образования в сервисе «Яндекс 360»"],
   },
   {
-    name: "Директор по развитию бизнеса ООО «Софтлайн Интеграция» Владимир Нестеров",
-    src: null,
-    alt: "Владимир Нестеров",
-    text: [],
+    name: "Нестеров Владимир Николаевич",
+    src: nesterov,
+    alt: "Нестеров Владимир Николаевич",
+    text: ["Директор по развитию бизнеса ООО «Софтлайн Интеграция»"],
   },
 ];
 
@@ -76,44 +80,38 @@ export const speakersDataPart2 = [
     src: gernehiy,
     alt: "Гернеший Василий Васильевич",
     text: [
-      "Заместитель директора ВШУ",
+      "Заместитель директора ВШУ, к.в.н.",
       "Почетный работник высшего профессионального образования РФ",
     ],
   },
   {
-    name: "Тимохов Федор Дмитриевич",
-    src: gernehiyV,
-    alt: "Тимохов Федор Дмитриевич",
-    text: ["Директор по продвижению TravelLine"],
+    name: "Лапиков Григорий Сергеевич",
+    src: lapikov,
+    alt: "Лапиков Григорий Сергеевич",
+    text: ["Руководитель клиентского сервиса компании «Pyrus»"],
   },
   {
     name: "Гербер Константин Александрович",
     src: gerber,
     alt: "Гербер Константин Александрович",
-    text: ["HRS"],
+    text: ["Директор по продукту системы Sonata PMS HRS"],
   },
   {
-    name: "Волков Кирилл Алексеевич",
-    src: volkovv,
-    alt: "Волков Кирилл Алексеевич",
-    text: ["Директор TRN, \n основатель Travel IT World"],
+    name: "Пустов Леонид Юрьевич",
+    src: pustov,
+    alt: "Пустов Леонид Юрьевич",
+    text: ["Основатель сообщества Travel Startups, руководитель комиссии по стартапам РСТ"],
   },
   {
-    name: "Андреев Валентин Александрович",
-    src: andreev,
-    alt: "Андреев Валентин Александрович",
-    text: ["Генеральный директор «Погнали!»"],
-  },
-  {
-    name: "Представитель Cosmos",
-    src: null,
-    alt: "Представитель Cosmos",
-    text: [],
-  },
-  {
-    name: "IT директор холдинга «Сафмар Плаза» Никишин Дмитрий Евгеньевич",
-    src: null,
+    name: "Никишин Дмитрий Евгеньевич",
+    src: nikishin,
     alt: "Никишин Дмитрий Евгеньевич",
-    text: [],
+    text: ["IT директор холдинга «Сафмар Плаза»"],
+  },
+  {
+    name: "Кочеткова Дарья Владимировна",
+    src: kochetkova,
+    alt: "Кочеткова Дарья Владимировна",
+    text: ["Исполнительный директор «Островок»"],
   },
 ];

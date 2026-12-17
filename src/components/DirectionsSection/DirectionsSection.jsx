@@ -74,7 +74,7 @@ const DirectionsSection = () => {
       <div className={styles.direction__shadow}>
         <div className={styles.section__wrap}>
           <div className={styles.direction__container}>
-            <Title className={styles.direction__title} >ФОКУСНЫЕ НАПРАВЛЕНЯ КОНФЕРЕНЦИИ</Title>
+            <Title className={styles.direction__title} >ФОКУСНЫЕ НАПРАВЛЕНИЯ КОНФЕРЕНЦИИ</Title>
 
             <ul className={styles.direction__list}>
               {data.map((item, index) => (
@@ -94,7 +94,7 @@ const DirectionsSection = () => {
                 href="https://disk.yandex.ru/i/Ypwq4nscC2HmfA"
               />
 
-              <p>Сборник материалов конференции будет размещен в РИНЦ</p>
+              <p>Материалы конференции будут размещены в сборнике РИНЦ, журнале ВАК</p>
             </div>
           </div>
         </div>
